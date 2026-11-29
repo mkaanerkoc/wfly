@@ -27,6 +27,28 @@ in Docker on your machine, and you use it in your browser. Your API keys never l
 |---|---|
 | ![Setup: exchange accounts](docs/images/setup-3-accounts.png) | ![Order ticket](docs/images/console-ticket.png) |
 
+## Backtest
+
+Each strategy on its own, starting with $10,000:
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/pnl-dark.png">
+  <img alt="Growth of $10,000 in backtest, Jan 2024 to Nov 2026: concave strategy to $67,828, convex strategy to $22,711" src="docs/images/pnl-light.png">
+</picture>
+
+| Strategy | $10,000 became | Per year | Worst drawdown | Worst week | Best week |
+|---|---:|---:|---:|---:|---:|
+| Concave | $67,828 | +94 % | −11.4 % | −9.7 % | +5.6 % |
+| Convex | $22,711 | +33 % | −11.6 % | −2.0 % | +57.7 % |
+
+The two complement each other. The concave strategy earns small amounts most weeks and loses on large moves. The
+convex one pays a small cost in the weeks it trades and earns on large moves.
+
+These are **backtest results, not live trading**. They use historical BTC and ETH option prices from January 2024 to
+November 2026, include Deribit fees and bid/offer spreads, and reinvest profits. That period has no crash on the
+scale of March 2020 or the FTX collapse. Most of the convex result comes from a few large weeks, and in a 2021–23
+replica it earned roughly nothing. Real results will differ.
+
 ## Install
 
 You need [Docker Desktop](https://www.docker.com/products/docker-desktop/) installed and running. On Windows, choose
