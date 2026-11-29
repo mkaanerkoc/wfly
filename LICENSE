@@ -1,0 +1,29 @@
+wfly: proprietary software license
+
+Copyright (c) 2026 the wfly authors. All rights reserved.
+
+The wfly Docker images and documentation in this repository ("the Software") are licensed, not sold.
+
+1. Use. If you received an activation code from the wfly authors, you may install the Software and run one install
+   per activation code, for trading your own accounts.
+
+2. Restrictions. You may not:
+   a. copy, redistribute, publish, sell, rent or share the Software, its images or your activation code with anyone;
+   b. run more installs than your activation codes allow;
+   c. reverse engineer, decompile, disassemble or modify the Software, except where applicable law expressly permits
+      it despite this restriction;
+   d. remove, disable or circumvent the activation check or any other technical protection in the Software.
+
+3. Termination. The authors may revoke an activation code or install at any time. This license ends automatically if
+   you break its terms; you must then stop using the Software and delete every copy.
+
+4. No advice. The Software places orders on exchanges with the API keys you provide. Nothing in it or in this
+   repository is financial, investment, legal or tax advice. You alone decide what it trades and are responsible for
+   your accounts and for complying with the laws that apply to you.
+
+5. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT
+   NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+6. Limitation of liability. IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+   INCLUDING TRADING LOSSES, LOST PROFITS, MISSED OR ERRONEOUS ORDERS, EXCHANGE OR NETWORK FAILURES, WHETHER IN AN
+   ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.

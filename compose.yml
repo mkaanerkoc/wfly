@@ -1,0 +1,21 @@
+# wfly console. Start: `docker compose up -d`, then open http://localhost:8095 and follow the setup.
+services:
+  wfly:
+    image: wfly:latest
+    container_name: wfly
+    restart: unless-stopped
+    ports:
+      # This computer only. To use the console from your phone on the same Wi-Fi, change to "8095:8095" (the console
+      # password still protects it; finish the setup on this computer first).
+      - "127.0.0.1:8095:8095"
+    volumes:
+      - wfly-data:/data  # keys, console password, plans, order logs
+    # On stop, wfly cancels its resting orders and tidies up open runs before exiting.
+    stop_grace_period: 3m
+    logging:
+      driver: json-file
+      options: { max-size: "20m", max-file: "5" }
+
+volumes:
+  wfly-data:
+    name: wfly-data
