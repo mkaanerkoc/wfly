@@ -33,16 +33,22 @@ Each strategy on its own, starting with $10,000:
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/pnl-dark.png">
-  <img alt="Growth of $10,000 in backtest, Jan 2024 to Nov 2026: concave strategy to $67,828, convex strategy to $22,711" src="docs/images/pnl-light.png">
+  <img alt="Growth of $10,000 in backtest, Jan 2024 to Nov 2026: concave strategy to $67,828 (its two legs alone: $54,557 and $12,433), convex strategy to $22,711" src="docs/images/pnl-light.png">
 </picture>
 
 | Strategy | $10,000 became | Per year | Worst drawdown | Worst week | Best week |
 |---|---:|---:|---:|---:|---:|
-| Concave | $67,828 | +94 % | −11.4 % | −9.7 % | +5.6 % |
+| Concave (both legs) | $67,828 | +94 % | −11.4 % | −9.7 % | +5.6 % |
+| ↳ Concave leg 1 alone | $54,557 | +80 % | −12.2 % | −9.7 % | +4.8 % |
+| ↳ Concave leg 2 alone | $12,433 | +8 % | −6.4 % | −4.3 % | +2.4 % |
 | Convex | $22,711 | +33 % | −11.6 % | −2.0 % | +57.7 % |
 
-The two complement each other. The concave strategy earns small amounts most weeks and loses on large moves. The
-convex one pays a small cost in the weeks it trades and earns on large moves.
+The concave strategy has two legs. Leg 1 trades every week. Leg 2 trades only when implied volatility is high, in 35
+of the 151 weeks, so on its own it grows slowly. Run together, it adds about $13,000 to leg 1 and lowers the worst
+drawdown slightly.
+
+The two strategies complement each other. The concave strategy earns small amounts most weeks and loses on large
+moves. The convex one pays a small cost in the weeks it trades and earns on large moves.
 
 These are **backtest results, not live trading**. They use historical BTC and ETH option prices from January 2024 to
 November 2026, include Deribit fees and bid/offer spreads, and reinvest profits. That period has no crash on the
